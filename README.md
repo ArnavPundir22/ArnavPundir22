@@ -4,30 +4,30 @@
 
 <div align="center">
   <a href="https://github.com/ArnavPundir22">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=10B981&center=true&vCenter=true&multiline=true&width=800&height=120&lines=%3E+_Full-Stack+Engineer+%26+UI%2FUX+Enthusiast;%3E+_Building+Intelligent+AI+%26+CV+Systems;%3E+_Crafting+3D+WebGL+Experiences;%3E+_Open-Source+Contributor+(Ranked+%2370+NSoC);%3E+_Always+learning%2C+always+building." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=d4af37&center=true&vCenter=true&multiline=true&width=800&height=120&lines=%3E+_Full-Stack+Engineer+%26+UI%2FUX+Enthusiast;%3E+_Building+Intelligent+AI+%26+CV+Systems;%3E+_Crafting+3D+WebGL+Experiences;%3E+_Open-Source+Contributor+(Ranked+%2370+NSoC);%3E+_Always+learning%2C+always+building." alt="Typing SVG" />
   </a>
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/B.Tech-CS%20%26%20Engineering-10b981?style=flat-square&logo=gitbook&logoColor=0d1117&labelColor=0d1117&color=10b981">
-  <img src="https://img.shields.io/badge/University-COER%20University-10b981?style=flat-square&logo=google-scholar&logoColor=0d1117&labelColor=0d1117&color=10b981">
-  <img src="https://img.shields.io/badge/Location-Roorkee,%20India-10b981?style=flat-square&logo=google-maps&logoColor=0d1117&labelColor=0d1117&color=10b981">
+  <img src="https://img.shields.io/badge/B.Tech-CS%20%26%20Engineering-d4af37?style=flat-square&logo=gitbook&logoColor=0d1117&labelColor=0d1117&color=d4af37">
+  <img src="https://img.shields.io/badge/University-COER%20University-d4af37?style=flat-square&logo=google-scholar&logoColor=0d1117&labelColor=0d1117&color=d4af37">
+  <img src="https://img.shields.io/badge/Location-Roorkee,%20India-d4af37?style=flat-square&logo=google-maps&logoColor=0d1117&labelColor=0d1117&color=d4af37">
 </div>
 
 <div align="center">
   <br/>
-  <a href="https://arnavpundir22.github.io/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=react&logoColor=10b981&labelColor=0d1117&color=10b981" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/arnav-pundir128ap"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=10b981&labelColor=0d1117&color=10b981" alt="LinkedIn" /></a>
-  <a href="mailto:arnavp128@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=10b981&labelColor=0d1117&color=10b981" alt="Email" /></a>
-  <a href="https://github.com/ArnavPundir22"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=10b981&labelColor=0d1117&color=10b981" alt="GitHub" /></a>
+  <a href="https://arnavpundir22.github.io/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=react&logoColor=d4af37&labelColor=0d1117&color=d4af37" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/arnav-pundir128ap"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=d4af37&labelColor=0d1117&color=d4af37" alt="LinkedIn" /></a>
+  <a href="mailto:arnavp128@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=d4af37&labelColor=0d1117&color=d4af37" alt="Email" /></a>
+  <a href="https://github.com/ArnavPundir22"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=d4af37&labelColor=0d1117&color=d4af37" alt="GitHub" /></a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=ArnavPundir22&color=10b981&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views">
-  <img src="https://img.shields.io/github/followers/ArnavPundir22?color=10b981&style=flat-square&logo=github&label=FOLLOWERS" alt="Followers">
-  <img src="https://img.shields.io/github/stars/ArnavPundir22?color=10b981&style=flat-square&logo=github&label=STARS" alt="Stars">
+  <img src="https://komarev.com/ghpvc/?username=ArnavPundir22&color=d4af37&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views">
+  <img src="https://img.shields.io/github/followers/ArnavPundir22?color=d4af37&style=flat-square&logo=github&label=FOLLOWERS" alt="Followers">
+  <img src="https://img.shields.io/github/stars/ArnavPundir22?color=d4af37&style=flat-square&logo=github&label=STARS" alt="Stars">
 </div>
 
 ---
@@ -58,9 +58,9 @@ $ cat arnav.json
 <br/>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Specialty-WebRTC_&_Real--Time-10b981?style=flat-square&logoColor=0d1117&labelColor=0d1117&color=10b981">
-  <img src="https://img.shields.io/badge/Specialty-Computer_Vision_&_YOLOv8-10b981?style=flat-square&logoColor=0d1117&labelColor=0d1117&color=10b981">
-  <img src="https://img.shields.io/badge/Specialty-3D_WebGL_&_GSAP-10b981?style=flat-square&logoColor=0d1117&labelColor=0d1117&color=10b981">
+  <img src="https://img.shields.io/badge/Specialty-WebRTC_&_Real--Time-d4af37?style=flat-square&logoColor=0d1117&labelColor=0d1117&color=d4af37">
+  <img src="https://img.shields.io/badge/Specialty-Computer_Vision_&_YOLOv8-d4af37?style=flat-square&logoColor=0d1117&labelColor=0d1117&color=d4af37">
+  <img src="https://img.shields.io/badge/Specialty-3D_WebGL_&_GSAP-d4af37?style=flat-square&logoColor=0d1117&labelColor=0d1117&color=d4af37">
 </div>
 
 ---
@@ -154,7 +154,7 @@ Visualize any GitHub user's repository portfolio as a living, breathing 3D city 
 <br/>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Education-B.Tech_Computer_Science-0d1117?style=for-the-badge&logo=probot&logoColor=10b981&labelColor=0d1117&color=10b981" alt="Education">
+  <img src="https://img.shields.io/badge/Education-B.Tech_Computer_Science-0d1117?style=for-the-badge&logo=probot&logoColor=d4af37&labelColor=0d1117&color=d4af37" alt="Education">
 </div>
 
 ---
@@ -162,10 +162,10 @@ Visualize any GitHub user's repository portfolio as a living, breathing 3D city 
 ### `> gh metrics --display`
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ArnavPundir22&show_icons=true&theme=dark&hide_border=true&title_color=10b981&icon_color=10b981&text_color=c9d1d9&bg_color=0d1117" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ArnavPundir22&theme=dark&hide_border=true&stroke=0000&background=0d1117&ring=10b981&fire=10b981&currStreakLabel=10b981" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ArnavPundir22&show_icons=true&theme=dark&hide_border=true&title_color=d4af37&icon_color=d4af37&text_color=c9d1d9&bg_color=0d1117" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ArnavPundir22&theme=dark&hide_border=true&stroke=0000&background=0d1117&ring=d4af37&fire=d4af37&currStreakLabel=d4af37" width="48%" />
   <br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArnavPundir22&layout=compact&theme=dark&hide_border=true&title_color=10b981&text_color=c9d1d9&bg_color=0d1117" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArnavPundir22&layout=compact&theme=dark&hide_border=true&title_color=d4af37&text_color=c9d1d9&bg_color=0d1117" width="48%" />
 </div>
 
 ---
@@ -173,7 +173,7 @@ Visualize any GitHub user's repository portfolio as a living, breathing 3D city 
 ### `> monitor --activity`
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ArnavPundir22&bg_color=0d1117&color=10b981&line=10b981&point=c9d1d9&hide_border=true&theme=github-dark" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ArnavPundir22&bg_color=0d1117&color=d4af37&line=d4af37&point=c9d1d9&hide_border=true&theme=github-dark" width="100%" />
 </div>
 
 ---
@@ -210,9 +210,9 @@ current_focus:
 <div align="center">
   <p><b>"Talk is cheap. Show me the code."</b></p>
   
-  <a href="https://arnavpundir22.github.io/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=react&logoColor=10b981&labelColor=0d1117&color=10b981" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/arnav-pundir128ap"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=10b981&labelColor=0d1117&color=10b981" alt="LinkedIn" /></a>
+  <a href="https://arnavpundir22.github.io/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=react&logoColor=d4af37&labelColor=0d1117&color=d4af37" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/arnav-pundir128ap"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=d4af37&labelColor=0d1117&color=d4af37" alt="LinkedIn" /></a>
   
   <br/><br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=10b981&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=d4af37&height=100&section=footer" />
 </div>
