@@ -170,16 +170,6 @@ Visualize any GitHub user's repository portfolio as a living, breathing 3D city 
 
 ---
 
-### `> cat /var/log/trophies`
-
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=ArnavPundir22&theme=darkhub&column=7&margin-w=15&no-frame=true&title-text-color=00f2fe" alt="Trophies" />
-  </a>
-</div>
-
----
-
 ### `> monitor --activity`
 
 <div align="center">
@@ -194,17 +184,6 @@ Visualize any GitHub user's repository portfolio as a living, breathing 3D city 
   <img src="https://profile-summary-card.vercel.app/api/cards/profile-details?username=ArnavPundir22&theme=github_dark" width="100%">
 </div>
 
----
-
-### `> ./snake_game.py`
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArnavPundir22/ArnavPundir22/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArnavPundir22/ArnavPundir22/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ArnavPundir22/ArnavPundir22/output/github-contribution-grid-snake-dark.svg">
-  </picture>
-</div>
 
 ---
 
