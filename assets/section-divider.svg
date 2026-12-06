@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="trackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#8b5cf6" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.45"/>
+      <stop offset="75%" stop-color="#8b5cf6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="1"/>
+      <stop offset="85%" stop-color="#22d3ee" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+
+    <style>
+      @keyframes sweepBeam {
+        0% { transform: translateX(-240px); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translateX(1240px); opacity: 0; }
+      }
+      @keyframes diamondPulse {
+        0%, 100% { transform: scale(0.9); opacity: 0.65; }
+        50% { transform: scale(1.2); opacity: 1; }
+      }
+      .beam { animation: sweepBeam 4.4s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      .diamond { transform-box: fill-box; transform-origin: center; animation: diamondPulse 2.6s ease-in-out infinite; }
+    </style>
+
+    <clipPath id="lineClip">
+      <rect x="40" y="12" width="1120" height="4" rx="2"/>
+    </clipPath>
+  </defs>
+
+  <rect x="40" y="13" width="1120" height="2" rx="1" fill="url(#trackGrad)"/>
+  <g clip-path="url(#lineClip)">
+    <rect x="0" y="12.5" width="240" height="3" rx="1.5" fill="url(#pulseBeam)" class="beam"/>
+  </g>
+  <polygon points="600,7 607,14 600,21 593,14" fill="#0d1117" stroke="#22d3ee" stroke-width="1.5" class="diamond"/>
+</svg>

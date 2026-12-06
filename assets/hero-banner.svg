@@ -1,0 +1,297 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Arnav Pundir — Full-Stack Software Engineer and Applied AI Systems Builder">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12"/>
+      <stop offset="50%" stop-color="#0d1220"/>
+      <stop offset="100%" stop-color="#080c16"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#e9d5ff"/>
+      <stop offset="75%" stop-color="#a5f3fc"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+
+    <linearGradient id="accentLineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="60%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.18"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.20"/>
+    </linearGradient>
+
+    <radialGradient id="auroraViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.26"/>
+      <stop offset="60%" stop-color="#6d28d9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="auroraCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#0e7490" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#8b5cf6" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="cyberGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#8b5cf6" stroke-width="0.6" stroke-opacity="0.09"/>
+    </pattern>
+
+    <radialGradient id="gridMaskGrad" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect x="0" y="0" width="1200" height="340" fill="url(#gridMaskGrad)"/>
+    </mask>
+
+    <clipPath id="cardClip">
+      <rect x="4" y="4" width="1192" height="332" rx="20"/>
+    </clipPath>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <style>
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+      @keyframes fadeSlideUp {
+        0% { opacity: 0.72; transform: translateY(6px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes lineReveal {
+        0% { transform: scaleX(0.35); opacity: 0.75; }
+        100% { transform: scaleX(1); opacity: 1; }
+      }
+      @keyframes auroraFloatA {
+        0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.9; }
+        50% { transform: translate(28px, 14px) scale(1.08); opacity: 1; }
+      }
+      @keyframes auroraFloatB {
+        0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.85; }
+        50% { transform: translate(-24px, 18px) scale(1.1); opacity: 1; }
+      }
+      @keyframes pingRing {
+        0% { transform: scale(1); opacity: 0.75; }
+        80%, 100% { transform: scale(2.6); opacity: 0; }
+      }
+      @keyframes borderTrace {
+        0% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: -2960; }
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinReverse {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes corePulse {
+        0%, 100% { transform: scale(0.95); opacity: 0.85; }
+        50% { transform: scale(1.08); opacity: 1; }
+      }
+      @keyframes roleCycle {
+        0% { opacity: 0; transform: translateY(9px); }
+        3.5% { opacity: 1; transform: translateY(0); }
+        21.5% { opacity: 1; transform: translateY(0); }
+        25% { opacity: 0; transform: translateY(-9px); }
+        100% { opacity: 0; transform: translateY(-9px); }
+      }
+
+      .enter-1 { animation: fadeSlideUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0s both; }
+      .enter-2 { animation: fadeSlideUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0s both; }
+      .enter-3 { transform-box: fill-box; transform-origin: left center; animation: lineReveal 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0s both; }
+      .enter-4 { animation: fadeSlideUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.05s both; }
+      .enter-5 { animation: fadeSlideUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both; }
+      .enter-6 { animation: fadeSlideUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both; }
+
+      .aurora-a { transform-box: fill-box; transform-origin: center; animation: auroraFloatA 10s ease-in-out infinite; }
+      .aurora-b { transform-box: fill-box; transform-origin: center; animation: auroraFloatB 12s ease-in-out infinite; }
+      .ping { transform-box: fill-box; transform-origin: center; animation: pingRing 2.2s cubic-bezier(0, 0, 0.2, 1) infinite; }
+      .trace { stroke-dasharray: 220 2740; animation: borderTrace 9s linear infinite; }
+
+      .ring-cw { transform-box: fill-box; transform-origin: center; animation: spinSlow 26s linear infinite; }
+      .ring-ccw { transform-box: fill-box; transform-origin: center; animation: spinReverse 18s linear infinite; }
+      .core-pulse { transform-box: fill-box; transform-origin: center; animation: corePulse 3.6s ease-in-out infinite; }
+
+      .role-1 { animation: roleCycle 14s cubic-bezier(0.22, 1, 0.36, 1) -0.6s infinite both; }
+      .role-2 { animation: roleCycle 14s cubic-bezier(0.22, 1, 0.36, 1) -11.1s infinite both; }
+      .role-3 { animation: roleCycle 14s cubic-bezier(0.22, 1, 0.36, 1) -7.6s infinite both; }
+      .role-4 { animation: roleCycle 14s cubic-bezier(0.22, 1, 0.36, 1) -4.1s infinite both; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Obsidian Surface -->
+    <rect x="4" y="4" width="1192" height="332" rx="20" fill="url(#bgGrad)"/>
+
+    <!-- Masked Cyber Grid -->
+    <rect x="4" y="4" width="1192" height="332" fill="url(#cyberGrid)" mask="url(#gridMask)"/>
+
+    <!-- Ambient Auroras -->
+    <circle cx="220" cy="70" r="260" fill="url(#auroraViolet)" class="aurora-a"/>
+    <circle cx="980" cy="110" r="240" fill="url(#auroraCyan)" class="aurora-b"/>
+
+    <!-- Morphing Plasma Waves at Bottom -->
+    <path fill="url(#waveGrad2)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite" values="
+        M 4 294 Q 200 264 410 294 T 820 290 T 1196 286 L 1196 336 L 4 336 Z;
+        M 4 286 Q 210 314 420 284 T 830 296 T 1196 292 L 1196 336 L 4 336 Z;
+        M 4 294 Q 200 264 410 294 T 820 290 T 1196 286 L 1196 336 L 4 336 Z
+      "/>
+    </path>
+    <path fill="url(#waveGrad1)">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite" values="
+        M 4 306 Q 260 284 520 308 T 940 294 T 1196 306 L 1196 336 L 4 336 Z;
+        M 4 300 Q 250 320 500 296 T 960 312 T 1196 298 L 1196 336 L 4 336 Z;
+        M 4 306 Q 260 284 520 308 T 940 294 T 1196 306 L 1196 336 L 4 336 Z
+      "/>
+    </path>
+  </g>
+
+  <!-- Card Borders (Base + Animated Light Trace) -->
+  <rect x="4" y="4" width="1192" height="332" rx="20" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="4" y="4" width="1192" height="332" rx="20" fill="none" stroke="url(#borderGrad)" stroke-width="1.6" class="trace"/>
+
+  <!-- LEFT COLUMN: IDENTITY & CAROUSEL -->
+  <!-- Live Status Pill -->
+  <g class="enter-1">
+    <rect x="52" y="44" width="388" height="30" rx="15" fill="#0f172a" fill-opacity="0.88" stroke="#10b981" stroke-opacity="0.42" stroke-width="1"/>
+    <circle cx="72" cy="59" r="4" fill="#10b981" class="ping"/>
+    <circle cx="72" cy="59" r="4" fill="#10b981"/>
+    <text x="86" y="63" class="mono" font-size="11.2" font-weight="600" fill="#a7f3d0" letter-spacing="0.7">AVAILABLE FOR SWE &amp; AI ROLES · ROORKEE, IN</text>
+  </g>
+
+  <!-- Display Name -->
+  <g class="enter-2">
+    <text x="50" y="138" class="sans" font-size="60" font-weight="800" fill="url(#titleGrad)" letter-spacing="-1.5" filter="url(#softGlow)">ARNAV PUNDIR</text>
+  </g>
+
+  <!-- Animated Laser Underline -->
+  <rect x="52" y="152" width="310" height="3" rx="1.5" fill="url(#accentLineGrad)" class="enter-3"/>
+
+  <!-- Smooth Animated Rotating Role Carousel (4 slides) -->
+  <g font-size="18.5" font-weight="600" class="sans">
+    <g class="role-1">
+      <text x="52" y="190" fill="#a78bfa" class="mono" font-size="16">&gt;_</text>
+      <text x="82" y="190" fill="#f1f5f9">Full-Stack Software Engineer</text>
+      <text x="344" y="190" fill="#94a3b8" font-weight="500">· React 19 / Next.js 16 / Node</text>
+    </g>
+    <g class="role-2">
+      <text x="52" y="190" fill="#22d3ee" class="mono" font-size="16">&gt;_</text>
+      <text x="82" y="190" fill="#f1f5f9">Applied AI &amp; Computer Vision</text>
+      <text x="352" y="190" fill="#94a3b8" font-weight="500">· 512D ArcFace / YOLOv8 / Gemini</text>
+    </g>
+    <g class="role-3">
+      <text x="52" y="190" fill="#34d399" class="mono" font-size="16">&gt;_</text>
+      <text x="82" y="190" fill="#f1f5f9">Competitive Coding Lead</text>
+      <text x="308" y="190" fill="#94a3b8" font-weight="500">@ D-Coders Squad · COER University</text>
+    </g>
+    <g class="role-4">
+      <text x="52" y="190" fill="#c084fc" class="mono" font-size="16">&gt;_</text>
+      <text x="82" y="190" fill="#f1f5f9">Open-Source Security Contributor</text>
+      <text x="378" y="190" fill="#94a3b8" font-weight="500">· NSoC '26 Global Rank #70</text>
+    </g>
+  </g>
+
+  <!-- Micro Telemetry Pills -->
+  <g class="enter-4">
+    <rect x="52" y="218" width="170" height="32" rx="8" fill="#111827" fill-opacity="0.9" stroke="#334155" stroke-width="1"/>
+    <circle cx="68" cy="234" r="3.5" fill="#8b5cf6"/>
+    <text x="80" y="238" class="mono" font-size="11.5" fill="#e2e8f0">B.Tech CSE '24–28</text>
+  </g>
+  <g class="enter-5">
+    <rect x="234" y="218" width="194" height="32" rx="8" fill="#111827" fill-opacity="0.9" stroke="#334155" stroke-width="1"/>
+    <circle cx="250" cy="234" r="3.5" fill="#06b6d4"/>
+    <text x="262" y="238" class="mono" font-size="11.5" fill="#e2e8f0">LeetCode Top 15.6%</text>
+  </g>
+  <g class="enter-6">
+    <rect x="440" y="218" width="188" height="32" rx="8" fill="#111827" fill-opacity="0.9" stroke="#334155" stroke-width="1"/>
+    <circle cx="456" cy="234" r="3.5" fill="#10b981"/>
+    <text x="468" y="238" class="mono" font-size="11.5" fill="#e2e8f0">97/100 Lighthouse</text>
+  </g>
+
+  <!-- RIGHT COLUMN: ANIMATED 512D NEURAL ORBIT & TELEMETRY CORE -->
+  <g transform="translate(970, 152)">
+    <!-- Core Aura -->
+    <circle cx="0" cy="0" r="105" fill="url(#coreGlow)" class="core-pulse"/>
+
+    <!-- Outer Rotating Dashed Telemetry Ring -->
+    <g class="ring-cw">
+      <circle cx="0" cy="0" r="102" fill="none" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="1.4" stroke-dasharray="10 8 3 8"/>
+      <circle cx="0" cy="-102" r="3.5" fill="#a78bfa"/>
+      <circle cx="0" cy="102" r="3.5" fill="#22d3ee"/>
+    </g>
+
+    <!-- Middle Counter-Rotating Arc Ring -->
+    <g class="ring-ccw">
+      <circle cx="0" cy="0" r="78" fill="none" stroke="#06b6d4" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="58 26 24 26" stroke-linecap="round"/>
+    </g>
+
+    <!-- Inner Geometric Core -->
+    <polygon points="0,-48 42,-24 42,24 0,48 -42,24 -42,-24" fill="#0f172a" fill-opacity="0.92" stroke="#8b5cf6" stroke-opacity="0.7" stroke-width="1.5"/>
+    <polygon points="0,-38 33,-19 33,19 0,38 -33,19 -33,-19" fill="none" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1"/>
+
+    <!-- Core Readout -->
+    <text x="0" y="-2" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#ffffff">512D</text>
+    <text x="0" y="15" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#22d3ee" letter-spacing="1.2">NEURAL CORE</text>
+
+    <!-- Orbiting Data Packets on Tilted Ellipses -->
+    <g transform="rotate(-24)">
+      <ellipse cx="0" cy="0" rx="124" ry="42" fill="none" stroke="#8b5cf6" stroke-opacity="0.22" stroke-width="1"/>
+      <circle r="4" fill="#22d3ee" filter="url(#softGlow)">
+        <animateMotion dur="5.2s" repeatCount="indefinite" path="M 124 0 A 124 42 0 1 1 -124 0 A 124 42 0 1 1 124 0"/>
+      </circle>
+    </g>
+    <g transform="rotate(24)">
+      <ellipse cx="0" cy="0" rx="124" ry="42" fill="none" stroke="#06b6d4" stroke-opacity="0.22" stroke-width="1"/>
+      <circle r="4" fill="#a78bfa" filter="url(#softGlow)">
+        <animateMotion dur="6.4s" repeatCount="indefinite" path="M -124 0 A 124 42 0 1 1 124 0 A 124 42 0 1 1 -124 0"/>
+      </circle>
+    </g>
+  </g>
+
+  <!-- Orbit Telemetry Callout Chips (safely positioned outside core circles) -->
+  <g class="enter-4">
+    <rect x="1044" y="34" width="122" height="28" rx="7" fill="#0f172a" fill-opacity="0.92" stroke="#8b5cf6" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="1105" y="52" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#ddd6fe">&lt;1ms CPU BLAS</text>
+  </g>
+  <g class="enter-5">
+    <rect x="780" y="236" width="126" height="28" rx="7" fill="#0f172a" fill-opacity="0.92" stroke="#06b6d4" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="843" y="254" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#a5f3fc">17 MERGED PRs</text>
+  </g>
+  <g class="enter-6">
+    <rect x="1044" y="236" width="122" height="28" rx="7" fill="#0f172a" fill-opacity="0.92" stroke="#10b981" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="1105" y="254" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#a7f3d0">930K+ ETL ROWS</text>
+  </g>
+</svg>

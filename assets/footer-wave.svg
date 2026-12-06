@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="Arnav Pundir Profile Footer">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12"/>
+      <stop offset="100%" stop-color="#0d1220"/>
+    </linearGradient>
+
+    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.26"/>
+    </linearGradient>
+
+    <linearGradient id="fWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <clipPath id="fClip">
+      <rect x="4" y="4" width="1192" height="142" rx="18"/>
+    </clipPath>
+
+    <style>
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.2; transform: scale(0.8); }
+        50% { opacity: 1; transform: scale(1.25); }
+      }
+      .t1 { transform-box: fill-box; transform-origin: center; animation: twinkle 3.2s ease-in-out 0s infinite; }
+      .t2 { transform-box: fill-box; transform-origin: center; animation: twinkle 3.8s ease-in-out 1.1s infinite; }
+      .t3 { transform-box: fill-box; transform-origin: center; animation: twinkle 2.9s ease-in-out 0.6s infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#fClip)">
+    <rect x="4" y="4" width="1192" height="142" rx="18" fill="url(#fBg)"/>
+
+    <!-- Morphing Aurora Waves -->
+    <path fill="url(#fWave2)">
+      <animate attributeName="d" dur="8.5s" repeatCount="indefinite" values="
+        M 4 92 Q 220 56 440 94 T 880 86 T 1196 88 L 1196 146 L 4 146 Z;
+        M 4 86 Q 230 112 450 82 T 890 100 T 1196 82 L 1196 146 L 4 146 Z;
+        M 4 92 Q 220 56 440 94 T 880 86 T 1196 88 L 1196 146 L 4 146 Z
+      "/>
+    </path>
+    <path fill="url(#fWave1)">
+      <animate attributeName="d" dur="6.5s" repeatCount="indefinite" values="
+        M 4 106 Q 280 84 560 110 T 980 96 T 1196 108 L 1196 146 L 4 146 Z;
+        M 4 100 Q 260 124 540 96 T 980 114 T 1196 98 L 1196 146 L 4 146 Z;
+        M 4 106 Q 280 84 560 110 T 980 96 T 1196 108 L 1196 146 L 4 146 Z
+      "/>
+    </path>
+
+    <!-- Twinkling Motes -->
+    <circle cx="140" cy="34" r="2" fill="#a78bfa" class="t1"/>
+    <circle cx="290" cy="52" r="1.5" fill="#22d3ee" class="t2"/>
+    <circle cx="910" cy="46" r="2" fill="#22d3ee" class="t3"/>
+    <circle cx="1060" cy="30" r="1.8" fill="#34d399" class="t1"/>
+    <circle cx="1120" cy="64" r="1.5" fill="#a78bfa" class="t2"/>
+  </g>
+
+  <rect x="4" y="4" width="1192" height="142" rx="18" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+
+  <text x="600" y="54" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#f8fafc" letter-spacing="0.3">"Talk is cheap. Show me the code."</text>
+  <text x="600" y="80" text-anchor="middle" class="mono" font-size="11.5" fill="#a78bfa" letter-spacing="1.1">ARNAV PUNDIR · COER UNIVERSITY · ROORKEE, INDIA (IST UTC+5:30)</text>
+  <text x="600" y="102" text-anchor="middle" class="mono" font-size="10.5" fill="#94a3b8" letter-spacing="0.8">FULL-STACK SYSTEMS · APPLIED AI &amp; COMPUTER VISION · OPEN TO RELOCATE</text>
+</svg>

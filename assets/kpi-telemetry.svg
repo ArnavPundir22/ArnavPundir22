@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 148" width="1200" height="148" role="img" aria-label="Verified Engineering Impact Telemetry">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f1626"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+
+    <linearGradient id="sweepViolet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sweepCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sweepEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#34d399" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sweepPink" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#f472b6" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
+    </linearGradient>
+
+    <style>
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+      @keyframes cardIn {
+        0% { opacity: 0.75; transform: translateY(5px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 0.45; transform: scale(0.9); }
+        50% { opacity: 1; transform: scale(1.25); }
+      }
+      @keyframes shimmerBar {
+        0% { transform: translateX(-110px); opacity: 0; }
+        25% { opacity: 1; }
+        75% { opacity: 1; }
+        100% { transform: translateX(260px); opacity: 0; }
+      }
+
+      .c1 { transform-box: fill-box; transform-origin: center; animation: cardIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) 0s both; }
+      .c2 { transform-box: fill-box; transform-origin: center; animation: cardIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) 0.06s both; }
+      .c3 { transform-box: fill-box; transform-origin: center; animation: cardIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) 0.12s both; }
+      .c4 { transform-box: fill-box; transform-origin: center; animation: cardIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) 0.18s both; }
+
+      .dot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.4s ease-in-out infinite; }
+      .s1 { animation: shimmerBar 4.2s ease-in-out 0.2s infinite; }
+      .s2 { animation: shimmerBar 4.2s ease-in-out 1.2s infinite; }
+      .s3 { animation: shimmerBar 4.2s ease-in-out 2.2s infinite; }
+      .s4 { animation: shimmerBar 4.2s ease-in-out 3.2s infinite; }
+    </style>
+
+    <clipPath id="clip1"><rect x="6" y="6" width="282" height="136" rx="14"/></clipPath>
+    <clipPath id="clip2"><rect x="308" y="6" width="282" height="136" rx="14"/></clipPath>
+    <clipPath id="clip3"><rect x="610" y="6" width="282" height="136" rx="14"/></clipPath>
+    <clipPath id="clip4"><rect x="912" y="6" width="282" height="136" rx="14"/></clipPath>
+  </defs>
+
+  <!-- CARD 1: BIOSECURE AI PILOT -->
+  <g class="c1">
+    <g clip-path="url(#clip1)">
+      <rect x="6" y="6" width="282" height="136" rx="14" fill="url(#cardBg)"/>
+      <rect x="6" y="6" width="282" height="2.5" fill="#8b5cf6" fill-opacity="0.35"/>
+      <rect x="6" y="6" width="110" height="2.5" fill="url(#sweepViolet)" class="s1"/>
+    </g>
+    <rect x="6" y="6" width="282" height="136" rx="14" fill="none" stroke="#8b5cf6" stroke-opacity="0.32" stroke-width="1.2"/>
+    <circle cx="266" cy="28" r="4" fill="#a78bfa" class="dot"/>
+    <text x="26" y="32" class="mono" font-size="10.5" font-weight="600" fill="#a78bfa" letter-spacing="0.9">BIOMETRIC PILOT</text>
+    <text x="26" y="76" class="sans" font-size="36" font-weight="800" fill="#ffffff">829+</text>
+    <text x="26" y="102" class="sans" font-size="13.5" font-weight="600" fill="#e2e8f0">Enrolled Students Live</text>
+    <text x="26" y="123" class="mono" font-size="10.8" fill="#94a3b8">BioSecure AI · &gt;98.4% · 308 Tests</text>
+  </g>
+
+  <!-- CARD 2: COER-HMS ETL -->
+  <g class="c2">
+    <g clip-path="url(#clip2)">
+      <rect x="308" y="6" width="282" height="136" rx="14" fill="url(#cardBg)"/>
+      <rect x="308" y="6" width="282" height="2.5" fill="#06b6d4" fill-opacity="0.35"/>
+      <rect x="308" y="6" width="110" height="2.5" fill="url(#sweepCyan)" class="s2"/>
+    </g>
+    <rect x="308" y="6" width="282" height="136" rx="14" fill="none" stroke="#06b6d4" stroke-opacity="0.32" stroke-width="1.2"/>
+    <circle cx="568" cy="28" r="4" fill="#22d3ee" class="dot"/>
+    <text x="328" y="32" class="mono" font-size="10.5" font-weight="600" fill="#22d3ee" letter-spacing="0.9">CLINICAL DATA ETL</text>
+    <text x="328" y="76" class="sans" font-size="36" font-weight="800" fill="#ffffff">930K+</text>
+    <text x="328" y="102" class="sans" font-size="13.5" font-weight="600" fill="#e2e8f0">Hospital Records Exported</text>
+    <text x="328" y="123" class="mono" font-size="10.8" fill="#94a3b8">COER-HMS · 21 Datasets · 2018–26</text>
+  </g>
+
+  <!-- CARD 3: OPEN SOURCE -->
+  <g class="c3">
+    <g clip-path="url(#clip3)">
+      <rect x="610" y="6" width="282" height="136" rx="14" fill="url(#cardBg)"/>
+      <rect x="610" y="6" width="282" height="2.5" fill="#10b981" fill-opacity="0.35"/>
+      <rect x="610" y="6" width="110" height="2.5" fill="url(#sweepEmerald)" class="s3"/>
+    </g>
+    <rect x="610" y="6" width="282" height="136" rx="14" fill="none" stroke="#10b981" stroke-opacity="0.32" stroke-width="1.2"/>
+    <circle cx="870" cy="28" r="4" fill="#34d399" class="dot"/>
+    <text x="630" y="32" class="mono" font-size="10.5" font-weight="600" fill="#34d399" letter-spacing="0.9">OPEN SOURCE (NSOC '26)</text>
+    <text x="630" y="76" class="sans" font-size="36" font-weight="800" fill="#ffffff">#70</text>
+    <text x="630" y="102" class="sans" font-size="13.5" font-weight="600" fill="#e2e8f0">Global Contributor Rank</text>
+    <text x="630" y="123" class="mono" font-size="10.8" fill="#94a3b8">17 Merged PRs · 10 External Repos</text>
+  </g>
+
+  <!-- CARD 4: WEB PERF & ALGORITHMS -->
+  <g class="c4">
+    <g clip-path="url(#clip4)">
+      <rect x="912" y="6" width="282" height="136" rx="14" fill="url(#cardBg)"/>
+      <rect x="912" y="6" width="282" height="2.5" fill="#ec4899" fill-opacity="0.35"/>
+      <rect x="912" y="6" width="110" height="2.5" fill="url(#sweepPink)" class="s4"/>
+    </g>
+    <rect x="912" y="6" width="282" height="136" rx="14" fill="none" stroke="#ec4899" stroke-opacity="0.32" stroke-width="1.2"/>
+    <circle cx="1172" cy="28" r="4" fill="#f472b6" class="dot"/>
+    <text x="932" y="32" class="mono" font-size="10.5" font-weight="600" fill="#f472b6" letter-spacing="0.9">QUALITY &amp; ALGORITHMS</text>
+    <text x="932" y="76" class="sans" font-size="36" font-weight="800" fill="#ffffff">97/100</text>
+    <text x="932" y="102" class="sans" font-size="13.5" font-weight="600" fill="#e2e8f0">Lighthouse Perf (100 SEO)</text>
+    <text x="932" y="123" class="mono" font-size="10.8" fill="#94a3b8">LeetCode Top 15.6% · 350+ Solved</text>
+  </g>
+</svg>
