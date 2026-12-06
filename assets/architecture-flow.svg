@@ -42,6 +42,14 @@
       .st3 { animation: revealStage 0.45s cubic-bezier(0.16, 1, 0.3, 1) 0.12s both; }
       .st4 { animation: revealStage 0.45s cubic-bezier(0.16, 1, 0.3, 1) 0.18s both; }
 
+      @keyframes stageSpotlight {
+        0%, 22% { stroke-opacity: 0.92; }
+        28%, 100% { stroke-opacity: 0.32; }
+      }
+      .sp1 { animation: stageSpotlight 6.4s ease-in-out 0s infinite; }
+      .sp2 { animation: stageSpotlight 6.4s ease-in-out 1.6s infinite; }
+      .sp3 { animation: stageSpotlight 6.4s ease-in-out 3.2s infinite; }
+      .sp4 { animation: stageSpotlight 6.4s ease-in-out 4.8s infinite; }
       .flow-line { stroke-dasharray: 6 6; animation: dashFlow 1.4s linear infinite; }
       .live-dot { animation: pulseLive 1.8s ease-in-out infinite; }
     </style>
@@ -64,25 +72,37 @@
   <!-- Feedback Loop Conduit (Bottom Return Curve) -->
   <path id="returnCurve" d="M 1045 206 C 1045 236, 151 236, 151 206" fill="none" stroke="url(#pipeGrad)" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="5 6"/>
 
-  <!-- Animated Packets on Forward Pipes (negative begin = mid-flight from t=0) -->
+  <!-- Animated Packets on Forward Pipes (dual-stream mid-flight from t=0) -->
   <circle r="4" fill="#22d3ee" filter="url(#glowPacket)">
-    <animateMotion dur="1.3s" begin="-0.2s" repeatCount="indefinite" path="M 274 134 L 326 134"/>
+    <animateMotion dur="1.2s" begin="-0.2s" repeatCount="indefinite" path="M 274 134 L 326 134"/>
+  </circle>
+  <circle r="2.8" fill="#a5f3fc">
+    <animateMotion dur="1.2s" begin="-0.8s" repeatCount="indefinite" path="M 274 134 L 326 134"/>
   </circle>
   <circle r="4" fill="#a78bfa" filter="url(#glowPacket)">
-    <animateMotion dur="1.3s" begin="-0.6s" repeatCount="indefinite" path="M 572 134 L 624 134"/>
+    <animateMotion dur="1.2s" begin="-0.5s" repeatCount="indefinite" path="M 572 134 L 624 134"/>
+  </circle>
+  <circle r="2.8" fill="#ddd6fe">
+    <animateMotion dur="1.2s" begin="-1.1s" repeatCount="indefinite" path="M 572 134 L 624 134"/>
   </circle>
   <circle r="4" fill="#34d399" filter="url(#glowPacket)">
-    <animateMotion dur="1.3s" begin="-1.0s" repeatCount="indefinite" path="M 870 134 L 922 134"/>
+    <animateMotion dur="1.2s" begin="-0.9s" repeatCount="indefinite" path="M 870 134 L 922 134"/>
+  </circle>
+  <circle r="2.8" fill="#a7f3d0">
+    <animateMotion dur="1.2s" begin="-0.3s" repeatCount="indefinite" path="M 870 134 L 922 134"/>
   </circle>
 
-  <!-- Animated Packet on Return Sync Curve -->
+  <!-- Animated Dual Packets on Return Sync Curve -->
   <circle r="3.5" fill="#f472b6" filter="url(#glowPacket)">
-    <animateMotion dur="4.4s" begin="-1.5s" repeatCount="indefinite" path="M 1045 206 C 1045 236, 151 236, 151 206"/>
+    <animateMotion dur="4.2s" begin="-1.5s" repeatCount="indefinite" path="M 1045 206 C 1045 236, 151 236, 151 206"/>
+  </circle>
+  <circle r="2.5" fill="#22d3ee">
+    <animateMotion dur="4.2s" begin="-3.6s" repeatCount="indefinite" path="M 1045 206 C 1045 236, 151 236, 151 206"/>
   </circle>
 
   <!-- STAGE 1 -->
   <g class="st1">
-    <rect x="28" y="66" width="246" height="140" rx="12" fill="#0f172a" fill-opacity="0.92" stroke="#22d3ee" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="28" y="66" width="246" height="140" rx="12" fill="#0f172a" fill-opacity="0.92" stroke="#22d3ee" stroke-width="1.3" class="sp1"/>
     <rect x="38" y="66.5" width="226" height="3" rx="1.5" fill="#22d3ee" fill-opacity="0.85"/>
     <text x="46" y="92" class="mono" font-size="10.5" font-weight="700" fill="#22d3ee" letter-spacing="0.8">01 · CLIENT &amp; 3D EDGE</text>
     <text x="46" y="122" class="sans" font-size="14" font-weight="700" fill="#f8fafc">React 19 &amp; Next.js 16</text>
@@ -93,7 +113,7 @@
 
   <!-- STAGE 2 -->
   <g class="st2">
-    <rect x="326" y="66" width="246" height="140" rx="12" fill="#0f172a" fill-opacity="0.92" stroke="#a78bfa" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="326" y="66" width="246" height="140" rx="12" fill="#0f172a" fill-opacity="0.92" stroke="#a78bfa" stroke-width="1.3" class="sp2"/>
     <rect x="336" y="66.5" width="226" height="3" rx="1.5" fill="#a78bfa" fill-opacity="0.85"/>
     <text x="344" y="92" class="mono" font-size="10.5" font-weight="700" fill="#a78bfa" letter-spacing="0.8">02 · REAL-TIME &amp; API</text>
     <text x="344" y="122" class="sans" font-size="14" font-weight="700" fill="#f8fafc">Node.js · FastAPI · Flask</text>
@@ -104,7 +124,7 @@
 
   <!-- STAGE 3 -->
   <g class="st3">
-    <rect x="624" y="66" width="246" height="140" rx="12" fill="#0f172a" fill-opacity="0.92" stroke="#34d399" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="624" y="66" width="246" height="140" rx="12" fill="#0f172a" fill-opacity="0.92" stroke="#34d399" stroke-width="1.3" class="sp3"/>
     <rect x="634" y="66.5" width="226" height="3" rx="1.5" fill="#34d399" fill-opacity="0.85"/>
     <text x="642" y="92" class="mono" font-size="10.5" font-weight="700" fill="#34d399" letter-spacing="0.8">03 · AI &amp; VISION CORE</text>
     <text x="642" y="122" class="sans" font-size="14" font-weight="700" fill="#f8fafc">512D ArcFace &amp; YOLOv8</text>
@@ -115,7 +135,7 @@
 
   <!-- STAGE 4 -->
   <g class="st4">
-    <rect x="922" y="66" width="246" height="140" rx="12" fill="#0f172a" fill-opacity="0.92" stroke="#f472b6" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="922" y="66" width="246" height="140" rx="12" fill="#0f172a" fill-opacity="0.92" stroke="#f472b6" stroke-width="1.3" class="sp4"/>
     <rect x="932" y="66.5" width="226" height="3" rx="1.5" fill="#f472b6" fill-opacity="0.85"/>
     <text x="940" y="92" class="mono" font-size="10.5" font-weight="700" fill="#f472b6" letter-spacing="0.8">04 · DATA &amp; HARDENING</text>
     <text x="940" y="122" class="sans" font-size="14" font-weight="700" fill="#f8fafc">Supabase pgvector &amp; Redis</text>

@@ -14,7 +14,6 @@
   <a href="https://arnavpundir22.github.io/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=react&logoColor=22d3ee&labelColor=0d1117&color=8b5cf6" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/arnav-pundir128ap"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=22d3ee&labelColor=0d1117&color=8b5cf6" alt="LinkedIn" /></a>
   <a href="mailto:arnavp128@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=22d3ee&labelColor=0d1117&color=8b5cf6" alt="Email" /></a>
-  <a href="https://leetcode.com/u/Arnav_Pundir/"><img src="https://img.shields.io/badge/LeetCode_Top_15.6%25-0d1117?style=for-the-badge&logo=leetcode&logoColor=34d399&labelColor=0d1117&color=10b981" alt="LeetCode" /></a>
   <a href="https://www.dcoderssquad.com/leaders"><img src="https://img.shields.io/badge/D--Coders_Lead-0d1117?style=for-the-badge&logo=codeforces&logoColor=a78bfa&labelColor=0d1117&color=8b5cf6" alt="D-Coders Squad" /></a>
   <a href="https://x.com/ArnavPundir22"><img src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=e2e8f0&labelColor=0d1117&color=334155" alt="X" /></a>
 </div>
@@ -26,6 +25,19 @@
   <img src="https://img.shields.io/github/followers/ArnavPundir22?color=06b6d4&style=flat-square&logo=github&label=FOLLOWERS&labelColor=0d1117" alt="Followers" />
   <img src="https://img.shields.io/github/stars/ArnavPundir22?color=8b5cf6&style=flat-square&logo=github&label=STARS&labelColor=0d1117" alt="Stars" />
   <img src="https://img.shields.io/badge/B.Tech_CSE_%2724--28-COER_University-10b981?style=flat-square&labelColor=0d1117" alt="COER University" />
+</div>
+
+<br/>
+
+<div align="center">
+  <b>Quick Jump:</b>&nbsp;
+  <a href="#architecture"><code>Architecture</code></a> ·
+  <a href="#spotlight"><code>Spotlight</code></a> ·
+  <a href="#projects"><code>Flagship Explorer</code></a> ·
+  <a href="#experience"><code>Experience &amp; OSS</code></a> ·
+  <a href="#credentials"><code>Credentials</code></a> ·
+  <a href="#telemetry"><code>Live Telemetry</code></a> ·
+  <a href="#connect"><code>Resumes &amp; Connect</code></a>
 </div>
 
 <br/>
@@ -46,12 +58,13 @@ I am a **Full-Stack Software Engineer & Applied AI Systems Builder** pursuing B.
   "role": "Full-Stack Software Engineer & Applied AI Systems Builder",
   "leadership": "Competitive Coding Lead @ D-Coders Squad (COER University)",
   "open_source": "NSoC '26 Global Rank #70 (17 Merged PRs / 10 Repos) | GSSoC '26",
-  "algorithms": "LeetCode Top 15.6% (350+ Solved)",
+  "systems": "18+ Engineered Full-Stack & Applied AI Systems",
   "core_stack": ["React 19", "Next.js 16", "TypeScript", "Node.js", "Python", "FastAPI", "PostgreSQL"],
   "open_to": ["SWE Internships", "Full-Stack Roles", "Applied AI / CV Engineering", "Freelance Systems"]
 }
 ```
 
+<a name="architecture"></a>
 <div align="center">
   <img src="./assets/section-divider.svg" width="100%" alt="" />
 </div>
@@ -74,6 +87,10 @@ I am a **Full-Stack Software Engineer & Applied AI Systems Builder** pursuing B.
 
 <br/>
 
+<details>
+<summary><b>⚡ Interactive Capability Matrix — Expand Full Stack Breakdown & Verified Benchmarks</b></summary>
+<br/>
+
 | Engineering Domain | Core Stack & Architecture | Verified Proof Point |
 | :--- | :--- | :--- |
 | **Frontend & 3D WebGL** | `React 19`, `Next.js 15/16`, `TypeScript`, `Tailwind`, `Three.js`, `GSAP`, `Framer Motion` | **97 Desktop / 96 Mobile** Perf, **100 A11y & SEO** (Lighthouse) |
@@ -81,11 +98,36 @@ I am a **Full-Stack Software Engineer & Applied AI Systems Builder** pursuing B.
 | **Applied AI & Vision** | `InsightFace (ArcFace 512D)`, `YOLOv8`, `ByteTrack`, `OpenCV`, `Gemini 2.5 Vision`, `MediaPipe` | **<1.0 ms** CPU BLAS vector match, **>98.4%** on 249 portraits |
 | **Backend & Security** | `Node.js`, `Express 5`, `FastAPI`, `Flask`, `Clerk JWT`, `PostgreSQL RLS`, `Fernet`, `HttpOnly` | **930,631** ETL records migrated + **308** passing unit tests |
 
+</details>
+
+<a name="spotlight"></a>
 <div align="center">
   <img src="./assets/section-divider.svg" width="100%" alt="" />
 </div>
 
-### `> ls -la ~/projects/flagship`
+### `> spotlight --carousel`
+
+<div align="center">
+  <img src="./assets/spotlight-carousel.svg" width="100%" alt="Auto-Cycling Flagship Systems Spotlight Carousel" />
+</div>
+
+<br/>
+
+<div align="center">
+  <b>Interactive Launchpad:</b>&nbsp;
+  <a href="https://zero-lag-utms.vercel.app"><img src="https://img.shields.io/badge/Launch_ZeroLag-0d1117?style=flat-square&logo=vercel&logoColor=22d3ee&color=06b6d4&labelColor=0d1117" alt="ZeroLag Live" /></a>
+  <a href="https://nexusstream-rtc.onrender.com"><img src="https://img.shields.io/badge/Launch_AuraMeet-0d1117?style=flat-square&logo=webrtc&logoColor=f472b6&color=ec4899&labelColor=0d1117" alt="AuraMeet Live" /></a>
+  <a href="https://occassions.vercel.app"><img src="https://img.shields.io/badge/Launch_Occasions-0d1117?style=flat-square&logo=nextdotjs&logoColor=a78bfa&color=8b5cf6&labelColor=0d1117" alt="Occasions Live" /></a>
+  <a href="https://arnavpundir22.github.io/GitHub-City/"><img src="https://img.shields.io/badge/Explore_GitHub_City_3D-0d1117?style=flat-square&logo=threedotjs&logoColor=34d399&color=10b981&labelColor=0d1117" alt="GitHub City 3D Live" /></a>
+  <a href="https://air-kalam-7w7q.vercel.app/"><img src="https://img.shields.io/badge/Try_Air--Kalam-0d1117?style=flat-square&logo=mediapipe&logoColor=22d3ee&color=06b6d4&labelColor=0d1117" alt="Air-Kalam Live" /></a>
+</div>
+
+<a name="projects"></a>
+<div align="center">
+  <img src="./assets/section-divider.svg" width="100%" alt="" />
+</div>
+
+### `> ls -la ~/projects/flagship` *(Click any system to expand architecture & benchmarks)*
 
 <details open>
 <summary><b>🛡️ BioSecure AI — Biometric Attendance & Template Aging Platform</b> &nbsp;<code>OFFICIAL COER UNIVERSITY PILOT</code></summary>
@@ -97,6 +139,13 @@ Automated facial recognition platform deployed in an official **COER University*
 | :--- | :--- | :--- |
 | Python, Flask, 512D InsightFace ArcFace, NumPy BLAS, Supabase `pgvector`, OpenCV | `<1.0 ms` CPU BLAS match · `>98.4%` accuracy on 249 portraits (`cos ≥ 0.40`) · 3D Pose-Gated EWMA (`α = 0.30`) · **308 unit tests** · **3,000-op stress test (`0.82–1.10s`, 0 errors)** | [Web System](https://github.com/ArnavPundir22/Face-Attendance-System-Web-Version) · [Hostel Gate](https://github.com/ArnavPundir22/BioSecure-AI---girls-Hostel-COER) |
 
+<details>
+<summary><i>📐 Deep-Dive: Embedding Vector Math & 3D Pose-Gated EWMA Drift Spec</i></summary>
+
+- **CPU BLAS Similarity**: Evaluates $S(\mathbf{Q}, \mathbf{M}) = \mathbf{Q} \cdot \mathbf{M}^T$ over unit-normalized $\mathbb{R}^{512}$ vectors in $< 1.0\text{ ms}$ without requiring GPUs, cutting 10–15 min roll calls to `< 900 ms`.
+- **3D Pose Gate & Aging**: Gates template updates on $|\mathrm{Yaw}| \le 25^\circ \land |\mathrm{Pitch}| \le 20^\circ$ with $\mathbf{E}_{t+1} = \mathrm{norm}((1-\alpha)\mathbf{E}_t + \alpha\mathbf{E}_{\text{new}})$, $\alpha = 0.30$, achieving `84.1%` healthy templates (`<15%` drift) and automated SMTP drift alerts.
+
+</details>
 </details>
 
 <details open>
@@ -159,8 +208,22 @@ Real-time multi-camera person detection, cross-camera re-identification, and spa
 
 </details>
 
-> **More Engineered Systems:** [ASL Translator (LSTM)](https://github.com/ArnavPundir22/ASL-translator) · [Air-Kalam (Live)](https://air-kalam-7w7q.vercel.app/) · [Aerial Traffic CV](https://github.com/ArnavPundir22/Traffic_analysis-system) · [Anti-Spoofing Liveness](https://github.com/ArnavPundir22/Anti-Spoofing-) · [SevaSetu Portal](https://github.com/ArnavPundir22/SevaSetu) · [DocBot RAG](https://github.com/ArnavPundir22/DocBot)
+<details>
+<summary><b>🗂️ Browse Full Catalog — 6 Additional AI, Vision & Full-Stack Systems</b></summary>
+<br/>
 
+| Category | System | Stack & Key Innovation | Links |
+| :--- | :--- | :--- | :--- |
+| **AI / CV** | **ASL Sign Language Translator** | MediaPipe face/pose/hand landmarks + TensorFlow/Keras LSTM classifier (Streamlit UI) | [Repo](https://github.com/ArnavPundir22/ASL-translator) |
+| **AI / CV** | **Aerial Traffic Analysis** | YOLOv8 & OpenCV vehicle flow rate, multi-class detection & lane density | [Repo](https://github.com/ArnavPundir22/Traffic_analysis-system) |
+| **AI / CV** | **Anti-Spoofing Liveness** | 2D FFT texture & Eye Aspect Ratio (EAR) blink detection defeating print/replay spoofs | [Repo](https://github.com/ArnavPundir22/Anti-Spoofing-) |
+| **Web / CV** | **Air-Kalam Canvas** | In-browser MediaPipe WebAssembly gesture whiteboard with Bezier interpolation | [Live](https://air-kalam-7w7q.vercel.app/) · [Repo](https://github.com/ArnavPundir22/Air-Kalam-) |
+| **Full-Stack** | **SevaSetu Booking Portal** | React.js, Tailwind CSS & Flask REST API for category discovery and slot scheduling | [Repo](https://github.com/ArnavPundir22/SevaSetu) |
+| **AI / NLP** | **DocBot Assistant** | PyQt5 & Gemini API RAG pipeline with sliding-window chunking & cosine retrieval | [Repo](https://github.com/ArnavPundir22/DocBot) |
+
+</details>
+
+<a name="experience"></a>
 <div align="center">
   <img src="./assets/section-divider.svg" width="100%" alt="" />
 </div>
@@ -182,6 +245,18 @@ Real-time multi-camera person detection, cross-camera re-identification, and spa
   - Migrated legacy `localStorage` JWTs to **rotating `HttpOnly` cookie sessions**, encrypted Aadhaar PII at rest using **Fernet cryptography**, tightened **CORS** rules, and shipped backend tests & pagination.
   - `Security` `HttpOnly Auth` `Fernet PII` `Open Source`
 
+<details>
+<summary><b>🔓 Expand NSoC '26 Open-Source PR Log — 17 Merged PRs Across 10 External Repositories</b></summary>
+<br/>
+
+- `KanavCode/smart-campus-utility-hub` (**8 merged**): `#161` `localStorage` -> `HttpOnly` cookies, `#171` rotating `accessToken` + `refreshToken` silent refresh, `#141` admin settings & profile completion, `#154`, `#162`, `#163`, `#187`, `#65`.
+- `Mrinalray/Cybershield_URL`: `#43` Safe Browsing timeout/retry, strict **CORS hardening**, baseline backend tests.
+- `ChronalLabs/Blood-Connect-By-ChronalLabs`: `#16` encrypt Aadhaar PII at rest with **Fernet symmetric cryptography**.
+- Additional merged contributions across `ItsVikasA/Innovision-Open-Source#253`, `shravaniwankhede/news-setu#15`, `SrashtiChauhan/Buildora-AI#1`, `Charushi06/StudyPlan#31`, `Mohit-368/ReadmeForge#54`, `fizaayesha/disease_identifier#18`, and `shwetap3000/Periodic-Table-Explorer#43`.
+
+</details>
+
+<a name="credentials"></a>
 <div align="center">
   <img src="./assets/section-divider.svg" width="100%" alt="" />
 </div>
@@ -194,13 +269,13 @@ Real-time multi-camera person detection, cross-camera re-identification, and spa
 | :--- | :--- | :--- | :---: |
 | **Global Rank #70** | Nexus Spring of Code (`NSoC '26`) | **17 merged PRs** across **10 external repos** (`Apr–Sep 2026`) | [Verify](https://drive.google.com/drive/folders/1Y9uOCb0bdL6XBZF77tvt6ZTIpuessB5h) |
 | **Accepted Contributor / Mentee** | GirlScript Summer of Code (`GSSoC '26`) | Open Source Track (`Apr–Sep 2026`) | [Verify](https://gssoc.girlscript.org/profile/9d938472-12fc-4980-bbdb-ee3f137552f0) |
-| **Top 15.6% Globally** | LeetCode | **350+ algorithmic problems** solved (`C++` & `Python`) | [Profile](https://leetcode.com/u/Arnav_Pundir/) |
 | **Azure AI Vision** | Microsoft Learn | Object detection, OCR, face verification & cloud AI | [Verify](https://learn.microsoft.com/en-us/users/arnavpundir-7070/achievements?tab=tab-learning-paths) |
 | **Intro to Generative AI** | Google | LLM foundations & responsible AI systems | [Verify](https://drive.google.com/file/d/1OUU8nCSkueaeqoJyA0rbvZGWvDGdsPbs/view?usp=drive_link) |
 | **Prompt Engineering (Copilot)** | GitHub | AI-assisted workflows across production codebases | [Verify](https://drive.google.com/file/d/1wjDyDttna5Z6ThdY7aGrTEk_trS5SV69/view?usp=drive_link) |
 
 </div>
 
+<a name="telemetry"></a>
 <div align="center">
   <img src="./assets/section-divider.svg" width="100%" alt="" />
 </div>
@@ -219,6 +294,7 @@ Real-time multi-camera person detection, cross-camera re-identification, and spa
   </a>
 </div>
 
+<a name="connect"></a>
 <div align="center">
   <img src="./assets/section-divider.svg" width="100%" alt="" />
 </div>
@@ -244,6 +320,13 @@ current_focus:
   <a href="https://arnavpundir22.github.io/Documents/Arnav_Pundir_FullStack_Resume.pdf"><img src="https://img.shields.io/badge/Full--Stack-0d1117?style=flat-square&logo=react&logoColor=22d3ee&color=06b6d4&labelColor=0d1117" alt="Full-Stack Resume" /></a>
   <a href="https://arnavpundir22.github.io/Documents/Arnav_Pundir_AI_Resume.pdf"><img src="https://img.shields.io/badge/AI_%26_Vision-0d1117?style=flat-square&logo=pytorch&logoColor=a78bfa&color=8b5cf6&labelColor=0d1117" alt="AI Resume" /></a>
   <a href="https://arnavpundir22.github.io/Documents/Arnav_Pundir_Comprehensive_Resume.pdf"><img src="https://img.shields.io/badge/Comprehensive-0d1117?style=flat-square&logo=readthedocs&logoColor=f472b6&color=ec4899&labelColor=0d1117" alt="Comprehensive Resume" /></a>
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="mailto:arnavp128@gmail.com?subject=Engineering%20Opportunity%20%E2%80%94%20Arnav%20Pundir"><img src="https://img.shields.io/badge/Start_a_Conversation-0d1117?style=for-the-badge&logo=gmail&logoColor=10b981&color=10b981&labelColor=0d1117" alt="Email Arnav" /></a>
+  <a href="https://arnavpundir22.github.io/"><img src="https://img.shields.io/badge/Explore_Interactive_Portfolio-0d1117?style=for-the-badge&logo=react&logoColor=22d3ee&color=8b5cf6&labelColor=0d1117" alt="Portfolio" /></a>
 </div>
 
 <br/>

@@ -173,7 +173,7 @@ def render_svg(stats: dict) -> str:
         fourth_val = "17+"
         fourth_sub = "10 repos · NSoC '26"
 
-    def _short(name: str, limit: int = 20) -> str:
+    def _short(name: str, limit: int = 16) -> str:
         return name if len(name) <= limit else name[: limit - 1] + "…"
 
     top_repo_text = " · ".join(f"{_short(name)} ★{s}" for name, s in stats["top_repos"])
@@ -216,6 +216,11 @@ def render_svg(stats: dict) -> str:
       <stop offset="0%" stop-color="#090d16"/>
       <stop offset="100%" stop-color="#0e1525"/>
     </linearGradient>
+    <linearGradient id="barSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
     <clipPath id="stackClip">
       <rect x="644" y="70" width="518" height="10" rx="5"/>
     </clipPath>
@@ -234,6 +239,21 @@ def render_svg(stats: dict) -> str:
         0%, 100% {{ opacity: 0.4; transform: scale(0.9); }}
         50% {{ opacity: 1; transform: scale(1.2); }}
       }}
+      @keyframes sheenSlide {{
+        0% {{ transform: translateX(-120px); opacity: 0; }}
+        20% {{ opacity: 1; }}
+        80% {{ opacity: 1; }}
+        100% {{ transform: translateX(520px); opacity: 0; }}
+      }}
+      @keyframes sparkWave {{
+        0%, 100% {{ transform: scaleY(0.35); }}
+        50% {{ transform: scaleY(1); }}
+      }}
+      .sheen {{ animation: sheenSlide 3.8s ease-in-out infinite; }}
+      .sw1 {{ transform-box: fill-box; transform-origin: bottom; animation: sparkWave 1.4s ease-in-out 0s infinite; }}
+      .sw2 {{ transform-box: fill-box; transform-origin: bottom; animation: sparkWave 1.4s ease-in-out 0.25s infinite; }}
+      .sw3 {{ transform-box: fill-box; transform-origin: bottom; animation: sparkWave 1.4s ease-in-out 0.5s infinite; }}
+      .sw4 {{ transform-box: fill-box; transform-origin: bottom; animation: sparkWave 1.4s ease-in-out 0.75s infinite; }}
       .bar-grow {{
         transform-box: fill-box;
         transform-origin: left center;
@@ -282,8 +302,15 @@ def render_svg(stats: dict) -> str:
     <text x="324" y="212" class="sans" font-size="25" font-weight="800" fill="#ffffff">{html.escape(fourth_val)}</text>
     <text x="412" y="210" class="mono" font-size="10.2" fill="#94a3b8">{html.escape(fourth_sub)}</text>
 
-    <!-- Top Repos Strip -->
+    <!-- Top Repos Strip + Animated Activity Spark Bars -->
     <text x="28" y="262" class="mono" font-size="10.5" fill="#94a3b8">TOP REPOS: <tspan fill="#cbd5e1">{html.escape(top_repo_text)}</tspan></text>
+    <g transform="translate(522, 248)">
+      <rect x="0" y="0" width="4" height="16" rx="2" fill="#8b5cf6" class="sw1"/>
+      <rect x="8" y="0" width="4" height="16" rx="2" fill="#22d3ee" class="sw2"/>
+      <rect x="16" y="0" width="4" height="16" rx="2" fill="#10b981" class="sw3"/>
+      <rect x="24" y="0" width="4" height="16" rx="2" fill="#a78bfa" class="sw4"/>
+      <rect x="32" y="0" width="4" height="16" rx="2" fill="#22d3ee" class="sw2"/>
+    </g>
   </g>
 
   <!-- RIGHT PANEL: LANGUAGE DISTRIBUTION -->
@@ -294,9 +321,10 @@ def render_svg(stats: dict) -> str:
     <text x="1166" y="36" text-anchor="end" class="mono" font-size="10.2" fill="#64748b">{html.escape(stats['lang_mode'])}</text>
     <line x1="634" y1="52" x2="1170" y2="52" stroke="#1e293b" stroke-width="1"/>
 
-    <!-- Stacked Overview Bar -->
+    <!-- Stacked Overview Bar + Moving Sheen -->
     <g clip-path="url(#stackClip)" class="stack-grow">
       {"".join(stacked_segments)}
+      <rect x="644" y="70" width="90" height="10" fill="url(#barSheen)" class="sheen"/>
     </g>
 
     <!-- Individual Animated Bars -->

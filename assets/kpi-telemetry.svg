@@ -55,6 +55,21 @@
       .s2 { animation: shimmerBar 4.2s ease-in-out 1.2s infinite; }
       .s3 { animation: shimmerBar 4.2s ease-in-out 2.2s infinite; }
       .s4 { animation: shimmerBar 4.2s ease-in-out 3.2s infinite; }
+
+      @keyframes sparkDraw {
+        0% { stroke-dashoffset: 90; opacity: 0.25; }
+        55% { stroke-dashoffset: 0; opacity: 0.9; }
+        100% { stroke-dashoffset: -90; opacity: 0.25; }
+      }
+      @keyframes cardGlow {
+        0%, 22% { stroke-opacity: 0.78; }
+        28%, 100% { stroke-opacity: 0.28; }
+      }
+      .spark { stroke-dasharray: 45 45; animation: sparkDraw 3.6s ease-in-out infinite; }
+      .g1 { animation: cardGlow 8s ease-in-out 0s infinite; }
+      .g2 { animation: cardGlow 8s ease-in-out 2s infinite; }
+      .g3 { animation: cardGlow 8s ease-in-out 4s infinite; }
+      .g4 { animation: cardGlow 8s ease-in-out 6s infinite; }
     </style>
 
     <clipPath id="clip1"><rect x="6" y="6" width="282" height="136" rx="14"/></clipPath>
@@ -70,7 +85,8 @@
       <rect x="6" y="6" width="282" height="2.5" fill="#8b5cf6" fill-opacity="0.35"/>
       <rect x="6" y="6" width="110" height="2.5" fill="url(#sweepViolet)" class="s1"/>
     </g>
-    <rect x="6" y="6" width="282" height="136" rx="14" fill="none" stroke="#8b5cf6" stroke-opacity="0.32" stroke-width="1.2"/>
+    <rect x="6" y="6" width="282" height="136" rx="14" fill="none" stroke="#8b5cf6" stroke-width="1.3" class="g1"/>
+    <path d="M 218 76 L 230 68 L 240 73 L 252 60 L 266 64" fill="none" stroke="#a78bfa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="spark"/>
     <circle cx="266" cy="28" r="4" fill="#a78bfa" class="dot"/>
     <text x="26" y="32" class="mono" font-size="10.5" font-weight="600" fill="#a78bfa" letter-spacing="0.9">BIOMETRIC PILOT</text>
     <text x="26" y="76" class="sans" font-size="36" font-weight="800" fill="#ffffff">829+</text>
@@ -85,7 +101,8 @@
       <rect x="308" y="6" width="282" height="2.5" fill="#06b6d4" fill-opacity="0.35"/>
       <rect x="308" y="6" width="110" height="2.5" fill="url(#sweepCyan)" class="s2"/>
     </g>
-    <rect x="308" y="6" width="282" height="136" rx="14" fill="none" stroke="#06b6d4" stroke-opacity="0.32" stroke-width="1.2"/>
+    <rect x="308" y="6" width="282" height="136" rx="14" fill="none" stroke="#06b6d4" stroke-width="1.3" class="g2"/>
+    <path d="M 520 76 L 532 70 L 542 63 L 554 67 L 568 58" fill="none" stroke="#22d3ee" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="spark"/>
     <circle cx="568" cy="28" r="4" fill="#22d3ee" class="dot"/>
     <text x="328" y="32" class="mono" font-size="10.5" font-weight="600" fill="#22d3ee" letter-spacing="0.9">CLINICAL DATA ETL</text>
     <text x="328" y="76" class="sans" font-size="36" font-weight="800" fill="#ffffff">930K+</text>
@@ -100,7 +117,8 @@
       <rect x="610" y="6" width="282" height="2.5" fill="#10b981" fill-opacity="0.35"/>
       <rect x="610" y="6" width="110" height="2.5" fill="url(#sweepEmerald)" class="s3"/>
     </g>
-    <rect x="610" y="6" width="282" height="136" rx="14" fill="none" stroke="#10b981" stroke-opacity="0.32" stroke-width="1.2"/>
+    <rect x="610" y="6" width="282" height="136" rx="14" fill="none" stroke="#10b981" stroke-width="1.3" class="g3"/>
+    <path d="M 822 76 L 834 65 L 844 71 L 856 62 L 870 59" fill="none" stroke="#34d399" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="spark"/>
     <circle cx="870" cy="28" r="4" fill="#34d399" class="dot"/>
     <text x="630" y="32" class="mono" font-size="10.5" font-weight="600" fill="#34d399" letter-spacing="0.9">OPEN SOURCE (NSOC '26)</text>
     <text x="630" y="76" class="sans" font-size="36" font-weight="800" fill="#ffffff">#70</text>
@@ -115,11 +133,12 @@
       <rect x="912" y="6" width="282" height="2.5" fill="#ec4899" fill-opacity="0.35"/>
       <rect x="912" y="6" width="110" height="2.5" fill="url(#sweepPink)" class="s4"/>
     </g>
-    <rect x="912" y="6" width="282" height="136" rx="14" fill="none" stroke="#ec4899" stroke-opacity="0.32" stroke-width="1.2"/>
+    <rect x="912" y="6" width="282" height="136" rx="14" fill="none" stroke="#ec4899" stroke-width="1.3" class="g4"/>
+    <path d="M 1124 76 L 1136 70 L 1146 66 L 1158 61 L 1172 58" fill="none" stroke="#f472b6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="spark"/>
     <circle cx="1172" cy="28" r="4" fill="#f472b6" class="dot"/>
-    <text x="932" y="32" class="mono" font-size="10.5" font-weight="600" fill="#f472b6" letter-spacing="0.9">QUALITY &amp; ALGORITHMS</text>
+    <text x="932" y="32" class="mono" font-size="10.5" font-weight="600" fill="#f472b6" letter-spacing="0.9">WEB PERFORMANCE &amp; SEO</text>
     <text x="932" y="76" class="sans" font-size="36" font-weight="800" fill="#ffffff">97/100</text>
     <text x="932" y="102" class="sans" font-size="13.5" font-weight="600" fill="#e2e8f0">Lighthouse Perf (100 SEO)</text>
-    <text x="932" y="123" class="mono" font-size="10.8" fill="#94a3b8">LeetCode Top 15.6% · 350+ Solved</text>
+    <text x="932" y="123" class="mono" font-size="10.8" fill="#94a3b8">100 A11y &amp; Best Practices · Vite</text>
   </g>
 </svg>

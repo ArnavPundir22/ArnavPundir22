@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 246" width="1200" height="246" role="img" aria-label="Animated Flagship Engineering Systems Carousel">
+  <defs>
+    <linearGradient id="spotBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080c15"/>
+      <stop offset="55%" stop-color="#0d1424"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+
+    <linearGradient id="progGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="50%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="spotClip">
+      <rect x="4" y="4" width="1192" height="238" rx="18"/>
+    </clipPath>
+
+    <style>
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+      @keyframes slideCycle {
+        0% { opacity: 0; transform: translateX(22px); }
+        3.5% { opacity: 1; transform: translateX(0); }
+        21.5% { opacity: 1; transform: translateX(0); }
+        25% { opacity: 0; transform: translateX(-22px); }
+        100% { opacity: 0; transform: translateX(-22px); }
+      }
+      @keyframes tabActive {
+        0%, 24% { stroke-opacity: 0.95; fill-opacity: 0.98; }
+        25.5%, 99% { stroke-opacity: 0.22; fill-opacity: 0.45; }
+        100% { stroke-opacity: 0.95; fill-opacity: 0.98; }
+      }
+      @keyframes progressSweep {
+        0% { transform: scaleX(0); }
+        96% { transform: scaleX(1); opacity: 1; }
+        100% { transform: scaleX(1); opacity: 0.2; }
+      }
+      @keyframes scanSweep {
+        0%, 100% { transform: translateY(-48px); }
+        50% { transform: translateY(48px); }
+      }
+      @keyframes barWave {
+        0%, 100% { transform: scaleY(0.35); }
+        50% { transform: scaleY(1); }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 0.45; transform: scale(0.9); }
+        50% { opacity: 1; transform: scale(1.25); }
+      }
+
+      .s1 { animation: slideCycle 18s cubic-bezier(0.16, 1, 0.3, 1) -0.8s infinite both; }
+      .s2 { animation: slideCycle 18s cubic-bezier(0.16, 1, 0.3, 1) -14.3s infinite both; }
+      .s3 { animation: slideCycle 18s cubic-bezier(0.16, 1, 0.3, 1) -9.8s infinite both; }
+      .s4 { animation: slideCycle 18s cubic-bezier(0.16, 1, 0.3, 1) -5.3s infinite both; }
+
+      .t1 { animation: tabActive 18s ease-in-out -0.8s infinite both; }
+      .t2 { animation: tabActive 18s ease-in-out -14.3s infinite both; }
+      .t3 { animation: tabActive 18s ease-in-out -9.8s infinite both; }
+      .t4 { animation: tabActive 18s ease-in-out -5.3s infinite both; }
+
+      .prog-bar { transform-box: fill-box; transform-origin: left center; animation: progressSweep 4.5s linear -0.8s infinite; }
+      .scanline { animation: scanSweep 2.6s ease-in-out infinite; }
+      .dot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2s ease-in-out infinite; }
+      .w1 { transform-box: fill-box; transform-origin: bottom; animation: barWave 1.1s ease-in-out 0s infinite; }
+      .w2 { transform-box: fill-box; transform-origin: bottom; animation: barWave 1.1s ease-in-out 0.2s infinite; }
+      .w3 { transform-box: fill-box; transform-origin: bottom; animation: barWave 1.1s ease-in-out 0.4s infinite; }
+      .w4 { transform-box: fill-box; transform-origin: bottom; animation: barWave 1.1s ease-in-out 0.6s infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#spotClip)">
+    <rect x="4" y="4" width="1192" height="238" rx="18" fill="url(#spotBg)"/>
+
+    <!-- Top Header & Animated Carousel Tabs -->
+    <circle cx="34" cy="30" r="4" fill="#22d3ee" class="dot"/>
+    <text x="48" y="34" class="mono" font-size="11" font-weight="700" fill="#cbd5e1" letter-spacing="1.2">FLAGSHIP SYSTEMS SPOTLIGHT // AUTO-CYCLING SHOWCASE</text>
+
+    <!-- 4 Step Indicator Tabs -->
+    <g transform="translate(650, 16)">
+      <rect x="0" y="0" width="124" height="26" rx="7" fill="#131c31" stroke="#8b5cf6" stroke-width="1.2" class="t1"/>
+      <text x="62" y="17" text-anchor="middle" class="mono" font-size="10.2" font-weight="600" fill="#ddd6fe">01 · BioSecure</text>
+
+      <rect x="134" y="0" width="124" height="26" rx="7" fill="#131c31" stroke="#22d3ee" stroke-width="1.2" class="t2"/>
+      <text x="196" y="17" text-anchor="middle" class="mono" font-size="10.2" font-weight="600" fill="#a5f3fc">02 · ZeroLag</text>
+
+      <rect x="268" y="0" width="124" height="26" rx="7" fill="#131c31" stroke="#34d399" stroke-width="1.2" class="t3"/>
+      <text x="330" y="17" text-anchor="middle" class="mono" font-size="10.2" font-weight="600" fill="#a7f3d0">03 · COER-HMS</text>
+
+      <rect x="402" y="0" width="124" height="26" rx="7" fill="#131c31" stroke="#f472b6" stroke-width="1.2" class="t4"/>
+      <text x="464" y="17" text-anchor="middle" class="mono" font-size="10.2" font-weight="600" fill="#fbcfe8">04 · AuraMeet</text>
+    </g>
+
+    <line x1="28" y1="54" x2="1172" y2="54" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- SLIDE 1: BIOSECURE AI -->
+    <g class="s1">
+      <rect x="34" y="72" width="176" height="24" rx="6" fill="#2e1065" stroke="#8b5cf6" stroke-opacity="0.5"/>
+      <text x="122" y="88" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#ddd6fe">COER UNIVERSITY PILOT</text>
+      <text x="34" y="132" class="sans" font-size="30" font-weight="800" fill="#ffffff">BioSecure AI — 512D Biometric Engine</text>
+      <text x="34" y="162" class="sans" font-size="14.5" fill="#cbd5e1">829 enrolled students (10 programs, 1,000+ logs) &amp; dual-gate 30 FPS hostel curfew system.</text>
+      <text x="34" y="196" class="mono" font-size="12" fill="#a78bfa">&lt;1.0 ms CPU BLAS Match  ·  &gt;98.4% Acc (249 Portraits)  ·  308 Tests  ·  3,000-Op Stress Verified</text>
+
+      <!-- Biometric Scan Graphic -->
+      <g transform="translate(1030, 140)">
+        <rect x="-80" y="-58" width="160" height="116" rx="12" fill="#0f172a" stroke="#8b5cf6" stroke-opacity="0.45"/>
+        <path d="M -52 -24 L -52 -38 L -38 -38 M 38 -38 L 52 -38 L 52 -24 M -52 24 L -52 38 L -38 38 M 38 38 L 52 38 L 52 24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="0" cy="-6" r="18" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
+        <path d="M -22 28 C -18 14, 18 14, 22 28" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
+        <rect x="-64" y="-3" width="128" height="6" fill="url(#scanGrad)" class="scanline"/>
+        <text x="0" y="50" text-anchor="middle" class="mono" font-size="9.5" fill="#34d399">COS ≥ 0.40 VERIFIED</text>
+      </g>
+    </g>
+
+    <!-- SLIDE 2: ZEROLAG -->
+    <g class="s2">
+      <rect x="34" y="72" width="176" height="24" rx="6" fill="#083344" stroke="#22d3ee" stroke-opacity="0.5"/>
+      <text x="122" y="88" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#a5f3fc">LOCAL-FIRST COLLAB PWA</text>
+      <text x="34" y="132" class="sans" font-size="30" font-weight="800" fill="#ffffff">ZeroLag — Reactive IndexedDB Architecture</text>
+      <text x="34" y="162" class="sans" font-size="14.5" fill="#cbd5e1">Instant local mutations via RxDB (Dexie + multi-tab leader election) synced over Supabase Realtime.</text>
+      <text x="34" y="196" class="mono" font-size="12" fill="#22d3ee">React 19 + TypeScript  ·  Clerk JWT + RLS  ·  Gemini 2.5 Vision OCR  ·  91 Perf / 100 SEO</text>
+
+      <!-- Dual-Node Sync Graphic -->
+      <g transform="translate(1030, 140)">
+        <rect x="-80" y="-58" width="160" height="116" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.45"/>
+        <rect x="-60" y="-22" width="44" height="32" rx="6" fill="#1e293b" stroke="#22d3ee"/>
+        <text x="-38" y="-2" text-anchor="middle" class="mono" font-size="9" fill="#a5f3fc">RxDB</text>
+        <rect x="16" y="-22" width="44" height="32" rx="6" fill="#1e293b" stroke="#10b981"/>
+        <text x="38" y="-2" text-anchor="middle" class="mono" font-size="9" fill="#a7f3d0">PGSQL</text>
+        <line x1="-16" y1="-6" x2="16" y2="-6" stroke="#22d3ee" stroke-dasharray="3 3" stroke-width="1.5"/>
+        <circle r="3.5" fill="#22d3ee">
+          <animateMotion dur="1.4s" repeatCount="indefinite" path="M -16 -6 L 16 -6 L -16 -6"/>
+        </circle>
+        <text x="0" y="38" text-anchor="middle" class="mono" font-size="9.5" fill="#22d3ee">0ms LOCAL WRITE</text>
+      </g>
+    </g>
+
+    <!-- SLIDE 3: COER-HMS -->
+    <g class="s3">
+      <rect x="34" y="72" width="176" height="24" rx="6" fill="#064e3b" stroke="#10b981" stroke-opacity="0.5"/>
+      <text x="122" y="88" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#a7f3d0">INSTITUTIONAL EHR &amp; ETL</text>
+      <text x="34" y="132" class="sans" font-size="30" font-weight="800" fill="#ffffff">COER-HMS — 930K+ Record Clinical Pipeline</text>
+      <text x="34" y="162" class="sans" font-size="14.5" fill="#cbd5e1">Hospital EHR across 13 clinical/billing tables plus streamed Python ETL migrating 8 years of records.</text>
+      <text x="34" y="196" class="mono" font-size="12" fill="#34d399">930,631 Migrated Records (2018–26)  ·  21 Datasets  ·  React 19 + Express 5 + JWT/Bcrypt</text>
+
+      <!-- Streaming Bars Graphic -->
+      <g transform="translate(1030, 140)">
+        <rect x="-80" y="-58" width="160" height="116" rx="12" fill="#0f172a" stroke="#10b981" stroke-opacity="0.45"/>
+        <rect x="-46" y="-26" width="14" height="52" rx="3" fill="#10b981" class="w1"/>
+        <rect x="-24" y="-26" width="14" height="52" rx="3" fill="#22d3ee" class="w2"/>
+        <rect x="-2" y="-26" width="14" height="52" rx="3" fill="#a78bfa" class="w3"/>
+        <rect x="20" y="-26" width="14" height="52" rx="3" fill="#34d399" class="w4"/>
+        <rect x="42" y="-26" width="14" height="52" rx="3" fill="#22d3ee" class="w2"/>
+        <text x="0" y="46" text-anchor="middle" class="mono" font-size="9.5" fill="#a7f3d0">21 DATASETS · 42.4MB</text>
+      </g>
+    </g>
+
+    <!-- SLIDE 4: AURAMEET -->
+    <g class="s4">
+      <rect x="34" y="72" width="176" height="24" rx="6" fill="#500724" stroke="#ec4899" stroke-opacity="0.5"/>
+      <text x="122" y="88" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#fbcfe8">EPHEMERAL WEBRTC SUITE</text>
+      <text x="34" y="132" class="sans" font-size="30" font-weight="800" fill="#ffffff">AuraMeet — P2P Video &amp; Air Draw Canvas</text>
+      <text x="34" y="162" class="sans" font-size="14.5" fill="#cbd5e1">Low-latency peer-to-peer WebRTC media rooms with Redis TTL purge and MediaPipe gesture drawing.</text>
+      <text x="34" y="196" class="mono" font-size="12" fill="#f472b6">WebRTC + Socket.IO  ·  Redis Pub/Sub (3600s TTL)  ·  Helmet + Rate Limit  ·  Jest CI</text>
+
+      <!-- P2P Mesh Graphic -->
+      <g transform="translate(1030, 140)">
+        <rect x="-80" y="-58" width="160" height="116" rx="12" fill="#0f172a" stroke="#ec4899" stroke-opacity="0.45"/>
+        <circle cx="-40" cy="-14" r="11" fill="#1e293b" stroke="#f472b6" stroke-width="1.5"/>
+        <circle cx="40" cy="-14" r="11" fill="#1e293b" stroke="#22d3ee" stroke-width="1.5"/>
+        <circle cx="0" cy="18" r="11" fill="#1e293b" stroke="#a78bfa" stroke-width="1.5"/>
+        <line x1="-29" y1="-14" x2="29" y2="-14" stroke="#f472b6" stroke-opacity="0.6" stroke-width="1.4"/>
+        <line x1="-32" y1="-6" x2="-9" y2="12" stroke="#a78bfa" stroke-opacity="0.6" stroke-width="1.4"/>
+        <line x1="32" y1="-6" x2="9" y2="12" stroke="#22d3ee" stroke-opacity="0.6" stroke-width="1.4"/>
+        <circle r="3" fill="#fbcfe8">
+          <animateMotion dur="2.1s" repeatCount="indefinite" path="M -40 -14 L 40 -14 L 0 18 Z"/>
+        </circle>
+        <text x="0" y="48" text-anchor="middle" class="mono" font-size="9.5" fill="#fbcfe8">P2P MESH · TTL 3600s</text>
+      </g>
+    </g>
+
+    <!-- Bottom Slide Transition Progress Bar -->
+    <rect x="28" y="226" width="1144" height="3" rx="1.5" fill="#1e293b"/>
+    <rect x="28" y="226" width="1144" height="3" rx="1.5" fill="url(#progGrad)" class="prog-bar"/>
+  </g>
+
+  <rect x="4" y="4" width="1192" height="238" rx="18" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+</svg>
