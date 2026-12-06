@@ -66,9 +66,9 @@
 
     <!-- Metric Tile 4 -->
     <rect x="306" y="158" width="258" height="78" rx="11" fill="#111827" stroke="#1e293b" stroke-width="1"/>
-    <text x="324" y="180" class="mono" font-size="10" font-weight="600" fill="#f472b6" letter-spacing="0.8">MERGED OSS PRs</text>
-    <text x="324" y="212" class="sans" font-size="25" font-weight="800" fill="#ffffff">17+</text>
-    <text x="412" y="210" class="mono" font-size="10.2" fill="#94a3b8">10 repos · NSoC &#x27;26</text>
+    <text x="324" y="180" class="mono" font-size="10" font-weight="600" fill="#f472b6" letter-spacing="0.8">COMMITS (12M)</text>
+    <text x="324" y="212" class="sans" font-size="25" font-weight="800" fill="#ffffff">1740</text>
+    <text x="412" y="210" class="mono" font-size="10.2" fill="#94a3b8">49 merged PRs</text>
 
     <!-- Top Repos Strip -->
     <text x="28" y="262" class="mono" font-size="10.5" fill="#94a3b8">TOP REPOS: <tspan fill="#cbd5e1">Air-Mouse ★3 · Face-Attendance-Sys… ★3 · BioSecure-AI---girl… ★2</tspan></text>
@@ -79,12 +79,12 @@
     <rect x="612" y="6" width="582" height="274" rx="16" fill="url(#tBg)" stroke="#06b6d4" stroke-opacity="0.32" stroke-width="1.2"/>
     <circle cx="638" cy="32" r="4" fill="#22d3ee" class="live"/>
     <text x="652" y="36" class="mono" font-size="11.5" font-weight="700" fill="#e2e8f0" letter-spacing="1.1">LANGUAGE TELEMETRY</text>
-    <text x="1166" y="36" text-anchor="end" class="mono" font-size="10.2" fill="#64748b">REPO SHARE</text>
+    <text x="1166" y="36" text-anchor="end" class="mono" font-size="10.2" fill="#64748b">BYTE VOLUME</text>
     <line x1="634" y1="52" x2="1170" y2="52" stroke="#1e293b" stroke-width="1"/>
 
     <!-- Stacked Overview Bar -->
     <g clip-path="url(#stackClip)" class="stack-grow">
-      <rect x="644.0" y="70" width="259.0" height="10" fill="#3572A5"/><rect x="903.0" y="70" width="98.7" height="10" fill="#F1E05A"/><rect x="1001.7" y="70" width="61.7" height="10" fill="#3178C6"/><rect x="1063.3" y="70" width="49.3" height="10" fill="#E34C26"/><rect x="1112.7" y="70" width="12.3" height="10" fill="#B07219"/><rect x="1125.0" y="70" width="37.0" height="10" fill="#DA5B0B"/>
+      <rect x="644.0" y="70" width="413.0" height="10" fill="#3572A5"/><rect x="1057.0" y="70" width="64.2" height="10" fill="#DA5B0B"/><rect x="1121.2" y="70" width="16.1" height="10" fill="#44a51c"/><rect x="1137.4" y="70" width="6.8" height="10" fill="#F1E05A"/><rect x="1144.2" y="70" width="5.8" height="10" fill="#E34C26"/><rect x="1150.0" y="70" width="12.0" height="10" fill="#3178C6"/>
     </g>
 
     <!-- Individual Animated Bars -->
@@ -93,36 +93,36 @@
     <circle cx="652" cy="112" r="4.5" fill="#3572A5"/>
     <text x="666" y="116" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">Python</text>
     <rect x="812" y="107" width="290" height="8" rx="4" fill="#1e293b"/>
-    <rect x="812" y="107" width="145.0" height="8" rx="4" fill="#3572A5" class="bar-grow" style="animation-delay: 0.04s"/>
-    <text x="1162" y="116" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#94a3b8">50.0%</text>
+    <rect x="812" y="107" width="231.2" height="8" rx="4" fill="#3572A5" class="bar-grow" style="animation-delay: 0.04s"/>
+    <text x="1162" y="116" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#94a3b8">79.7%</text>
   </g>
   <g class="row-1">
-    <circle cx="652" cy="142" r="4.5" fill="#F1E05A"/>
-    <text x="666" y="146" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">JavaScript</text>
+    <circle cx="652" cy="142" r="4.5" fill="#DA5B0B"/>
+    <text x="666" y="146" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">Jupyter Notebook</text>
     <rect x="812" y="137" width="290" height="8" rx="4" fill="#1e293b"/>
-    <rect x="812" y="137" width="55.2" height="8" rx="4" fill="#F1E05A" class="bar-grow" style="animation-delay: 0.10s"/>
-    <text x="1162" y="146" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#94a3b8">19.0%</text>
+    <rect x="812" y="137" width="36.0" height="8" rx="4" fill="#DA5B0B" class="bar-grow" style="animation-delay: 0.10s"/>
+    <text x="1162" y="146" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#94a3b8">12.4%</text>
   </g>
   <g class="row-2">
-    <circle cx="652" cy="172" r="4.5" fill="#3178C6"/>
-    <text x="666" y="176" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">TypeScript</text>
+    <circle cx="652" cy="172" r="4.5" fill="#44a51c"/>
+    <text x="666" y="176" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">QML</text>
     <rect x="812" y="167" width="290" height="8" rx="4" fill="#1e293b"/>
-    <rect x="812" y="167" width="34.5" height="8" rx="4" fill="#3178C6" class="bar-grow" style="animation-delay: 0.16s"/>
-    <text x="1162" y="176" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#94a3b8">11.9%</text>
+    <rect x="812" y="167" width="9.0" height="8" rx="4" fill="#44a51c" class="bar-grow" style="animation-delay: 0.16s"/>
+    <text x="1162" y="176" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#94a3b8">3.1%</text>
   </g>
   <g class="row-3">
-    <circle cx="652" cy="202" r="4.5" fill="#E34C26"/>
-    <text x="666" y="206" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">HTML</text>
+    <circle cx="652" cy="202" r="4.5" fill="#F1E05A"/>
+    <text x="666" y="206" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">JavaScript</text>
     <rect x="812" y="197" width="290" height="8" rx="4" fill="#1e293b"/>
-    <rect x="812" y="197" width="27.6" height="8" rx="4" fill="#E34C26" class="bar-grow" style="animation-delay: 0.22s"/>
-    <text x="1162" y="206" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#94a3b8">9.5%</text>
+    <rect x="812" y="197" width="8.0" height="8" rx="4" fill="#F1E05A" class="bar-grow" style="animation-delay: 0.22s"/>
+    <text x="1162" y="206" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#94a3b8">1.3%</text>
   </g>
   <g class="row-4">
-    <circle cx="652" cy="232" r="4.5" fill="#B07219"/>
-    <text x="666" y="236" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">Java</text>
+    <circle cx="652" cy="232" r="4.5" fill="#E34C26"/>
+    <text x="666" y="236" class="sans" font-size="12.5" font-weight="600" fill="#e2e8f0">HTML</text>
     <rect x="812" y="227" width="290" height="8" rx="4" fill="#1e293b"/>
-    <rect x="812" y="227" width="8.0" height="8" rx="4" fill="#B07219" class="bar-grow" style="animation-delay: 0.28s"/>
-    <text x="1162" y="236" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#94a3b8">2.4%</text>
+    <rect x="812" y="227" width="8.0" height="8" rx="4" fill="#E34C26" class="bar-grow" style="animation-delay: 0.28s"/>
+    <text x="1162" y="236" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#94a3b8">1.1%</text>
   </g>
 
     <text x="644" y="262" class="mono" font-size="10.5" fill="#94a3b8">CORE STACK: <tspan fill="#cbd5e1">PYTHON · TYPESCRIPT · JAVASCRIPT · C++ · SQL</tspan></text>
